@@ -1,0 +1,5 @@
+{:tasks
+ {josh (shell "npx josh")
+  tailwind {:requires [[clojure.string :as str]]
+            :task (shell (str "npx @tailwindcss/cli -i tailwind.css -o main.css "
+                              (str/join " " *command-line-args*)))}}}
